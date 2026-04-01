@@ -1,0 +1,64 @@
+[2026-03-31T05:11:33.252Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[2026-03-31T05:11:33.254Z] > authorizing via signed-in user (snihmathullah2oo7@gmail.com)
+[2026-03-31T05:11:33.254Z] [iam] checking project my-project-cb7f5 for permissions ["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get","firebasehosting.sites.update"]
+[2026-03-31T05:11:33.256Z] Checked if tokens are valid: true, expires at: 1774934937406
+[2026-03-31T05:11:33.260Z] Checked if tokens are valid: true, expires at: 1774934937406
+[2026-03-31T05:11:33.262Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/my-project-cb7f5:testIamPermissions [none]
+[2026-03-31T05:11:33.262Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/my-project-cb7f5:testIamPermissions  x-goog-user-project=my-project-cb7f5
+[2026-03-31T05:11:33.262Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/my-project-cb7f5:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get","firebasehosting.sites.update"]}
+[2026-03-31T05:11:33.779Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/my-project-cb7f5:testIamPermissions 200
+[2026-03-31T05:11:33.780Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/my-project-cb7f5:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get","firebasehosting.sites.update"]}
+[2026-03-31T05:11:33.780Z] Checked if tokens are valid: true, expires at: 1774934937406
+[2026-03-31T05:11:33.780Z] Checked if tokens are valid: true, expires at: 1774934937406
+[2026-03-31T05:11:33.780Z] >>> [apiv2][query] POST https://iam.googleapis.com/v1/projects/my-project-cb7f5/serviceAccounts/my-project-cb7f5@appspot.gserviceaccount.com:testIamPermissions [none]
+[2026-03-31T05:11:33.781Z] >>> [apiv2][body] POST https://iam.googleapis.com/v1/projects/my-project-cb7f5/serviceAccounts/my-project-cb7f5@appspot.gserviceaccount.com:testIamPermissions {"permissions":["iam.serviceAccounts.actAs"]}
+[2026-03-31T05:11:35.383Z] <<< [apiv2][status] POST https://iam.googleapis.com/v1/projects/my-project-cb7f5/serviceAccounts/my-project-cb7f5@appspot.gserviceaccount.com:testIamPermissions 200
+[2026-03-31T05:11:35.383Z] <<< [apiv2][body] POST https://iam.googleapis.com/v1/projects/my-project-cb7f5/serviceAccounts/my-project-cb7f5@appspot.gserviceaccount.com:testIamPermissions {"permissions":["iam.serviceAccounts.actAs"]}
+[2026-03-31T05:11:35.384Z] Checked if tokens are valid: true, expires at: 1774934937406
+[2026-03-31T05:11:35.384Z] Checked if tokens are valid: true, expires at: 1774934937406
+[2026-03-31T05:11:35.385Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/my-project-cb7f5 [none]
+[2026-03-31T05:11:35.926Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/my-project-cb7f5 200
+[2026-03-31T05:11:35.926Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/my-project-cb7f5 {"projectId":"my-project-cb7f5","projectNumber":"560107107312","displayName":"my-project","name":"projects/my-project-cb7f5","resources":{"hostingSite":"my-project-cb7f5"},"state":"ACTIVE","etag":"1_a5454184-fe78-4294-9af7-92fac3bb0766"}
+
+=== Deploying to 'my-project-cb7f5'...
+
+i  deploying functions, hosting 
+[2026-03-31T05:11:35.932Z] Checked if tokens are valid: true, expires at: 1774934937406
+[2026-03-31T05:11:35.932Z] Checked if tokens are valid: true, expires at: 1774934937406
+[2026-03-31T05:11:35.932Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/my-project-cb7f5 [none]
+[2026-03-31T05:11:36.256Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/my-project-cb7f5 200
+[2026-03-31T05:11:36.257Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/my-project-cb7f5 {"projectNumber":"560107107312","projectId":"my-project-cb7f5","lifecycleState":"ACTIVE","name":"my-project","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2026-03-30T05:24:02.108Z"}
+i  functions: preparing codebase default for deployment 
+i  functions: ensuring required API cloudfunctions.googleapis.com is enabled... 
+i  functions: ensuring required API cloudbuild.googleapis.com is enabled... 
+[2026-03-31T05:11:36.259Z] Checked if tokens are valid: true, expires at: 1774934937406
+[2026-03-31T05:11:36.259Z] Checked if tokens are valid: true, expires at: 1774934937406
+i  artifactregistry: ensuring required API artifactregistry.googleapis.com is enabled... 
+[2026-03-31T05:11:36.260Z] Checked if tokens are valid: true, expires at: 1774934937406
+[2026-03-31T05:11:36.260Z] Checked if tokens are valid: true, expires at: 1774934937406
+[2026-03-31T05:11:36.261Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/my-project-cb7f5/services/cloudbuild.googleapis.com [none]
+[2026-03-31T05:11:36.261Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/my-project-cb7f5/services/cloudbuild.googleapis.com  x-goog-user-project=my-project-cb7f5
+[2026-03-31T05:11:36.264Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/my-project-cb7f5/services/artifactregistry.googleapis.com [none]
+[2026-03-31T05:11:36.265Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/my-project-cb7f5/services/artifactregistry.googleapis.com  x-goog-user-project=my-project-cb7f5
+[2026-03-31T05:11:38.037Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/my-project-cb7f5/services/cloudbuild.googleapis.com 200
+[2026-03-31T05:11:38.037Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/my-project-cb7f5/services/cloudbuild.googleapis.com [omitted]
+!  functions: missing required API cloudbuild.googleapis.com. Enabling now... 
+[2026-03-31T05:11:38.038Z] Checked if tokens are valid: true, expires at: 1774934937406
+[2026-03-31T05:11:38.038Z] Checked if tokens are valid: true, expires at: 1774934937406
+[2026-03-31T05:11:38.038Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/my-project-cb7f5/services/cloudbuild.googleapis.com:enable [none]
+[2026-03-31T05:11:38.038Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/my-project-cb7f5/services/cloudbuild.googleapis.com:enable  x-goog-user-project=my-project-cb7f5
+[2026-03-31T05:11:38.066Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/my-project-cb7f5/services/artifactregistry.googleapis.com 200
+[2026-03-31T05:11:38.066Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/my-project-cb7f5/services/artifactregistry.googleapis.com [omitted]
+!  artifactregistry: missing required API artifactregistry.googleapis.com. Enabling now... 
+[2026-03-31T05:11:38.066Z] Checked if tokens are valid: true, expires at: 1774934937406
+[2026-03-31T05:11:38.066Z] Checked if tokens are valid: true, expires at: 1774934937406
+[2026-03-31T05:11:38.067Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/my-project-cb7f5/services/artifactregistry.googleapis.com:enable [none]
+[2026-03-31T05:11:38.067Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/my-project-cb7f5/services/artifactregistry.googleapis.com:enable  x-goog-user-project=my-project-cb7f5
+[2026-03-31T05:11:39.678Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/my-project-cb7f5/services/cloudbuild.googleapis.com:enable 400
+[2026-03-31T05:11:39.679Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/my-project-cb7f5/services/cloudbuild.googleapis.com:enable [omitted]
+[2026-03-31T05:11:39.689Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/my-project-cb7f5/services/artifactregistry.googleapis.com:enable 400
+[2026-03-31T05:11:39.689Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/my-project-cb7f5/services/artifactregistry.googleapis.com:enable [omitted]
+
+Error: Your project my-project-cb7f5 must be on the Blaze (pay-as-you-go) plan to complete this command. Required API cloudbuild.googleapis.com can't be enabled until the upgrade is complete. To upgrade, visit the following URL:
+
+https://console.firebase.google.com/project/my-project-cb7f5/usage/details
